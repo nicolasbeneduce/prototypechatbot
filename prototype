@@ -1,0 +1,17 @@
+dental-chatbot-backend/
+│
+├── package.json
+├── server.js
+├── .env.example
+│
+├── models/
+│   ├── Appointment.js
+│   ├── SupportTicket.js
+│   └── Faq.js
+│
+├── routes/
+│   ├── appointments.js
+│   ├── support.js
+│   └── faqs.js
+│
+└── README.md
